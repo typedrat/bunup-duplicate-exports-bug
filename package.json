@@ -1,0 +1,14 @@
+{
+  "name": "tmp.kaqloataxs",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@typescript/native-preview": "^7.0.0-dev.20251031.1",
+    "bunup": "^0.15.13"
+  },
+  "peerDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
